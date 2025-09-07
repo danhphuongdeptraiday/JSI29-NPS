@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="module">
+      import { v4 as uuidv4 } from "https://cdn.jsdelivr.net/npm/uuid@8.3.2/dist/esm-browser/index.js";
+      window.uuidv4 = uuidv4;
+    </script>
+
+    <style>
+        .product_creat_form {
+            width: 300px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            background-color: antiquewhite;
+            padding: 10px;
+        }
+        .product_creat_form input,
+        .product_creat_form textarea {
+            margin-bottom: 10px;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .productList {
+            width: 800px;
+            min-height: 400px;
+            border: 2px solid red;
+        }
+
+        .container {
+            width: 800px;
+            min-height: 300px;
+            border: 2px solid red;
+        }
+
+        .card {
+            width: 300px;
+            min-height: 400px;
+            background-color: beige;
+        }
+    </style>
+</head>
+<body>
+    <h1>Firebase</h1>
+    <div class="product_creat_form">
+        <h2>Image URL</h2>
+        <input type="text" placeholder="Enter image URL" id="input_image" required>
+        <h2>Name</h2>
+        <input type="text" placeholder="Enter name" id="input_name">
+        <h2>Description</h2>
+        <textarea name="" placeholder="Enter description" id="input_description"></textarea>
+        <h2>Price</h2>
+        <input type="text" placeholder="Enter price" id="input_price">
+        <hr>
+        <button id="addBtn">Add</button>
+    </div>
+
+    <button id="getAllBtn">Get All Value</button>
+    <div class="container">
+        <div class="card">
+            <img src="https://picsum.photos/seed/picsum/300/200" alt="" class="product_image">
+            <div class="infor">
+                <h1 class="product_name">abc</h1>
+                <h2 class="product_price">300</h2>
+                <p class="product_description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae distinctio id ipsum impedit cum mollitia doloremque harum illum aspernatur veniam nostrum ipsa, vel velit deleniti alias dolore nam non consectetur?</p>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./firebase.js"></script>
+</body>
+</html>

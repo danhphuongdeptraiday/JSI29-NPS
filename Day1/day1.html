@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .my_list_text {
+            width: 300px;
+            min-height: 200px;
+            border: 1px solid red;
+            padding: 10px;
+        }
+
+        .text {
+            color: cadetblue;
+            margin-left: 10px;
+        }
+        .line_text {
+            display: flex;
+            align-items: center;
+        }
+        .nth_list {
+            padding: 5px;
+            background-color: forestgreen;
+        }
+        .value {
+            background-color: antiquewhite;
+        }
+        .output {
+            border: 1px solid blue;
+            width: 100px;
+            min-height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="Enter something" id="my_input">
+    <button class="my_btn">submit</button>
+    <button class="my_btn">Close</button>
+    <div class="my_list_text">
+        <div class="line_text">
+            <!-- <p class="nth_list">1</p>
+            <p class="value">Noi Dung</p>
+            <button class="delete_button">Xoa</button> -->
+        </div>
+    </div>
+    <div class="output"></div>
+    <script src="./app.js"></script>
+</body>
+</html>
